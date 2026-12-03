@@ -92,7 +92,7 @@ Enable Capte's marketing and operations team to generate 1-click **branded short
 
 ---
 
-### 4. Marketing Team Daily Workflow
+### 4. Recommended Workflow
 
 1. Navigate to any published blog post on [capte.co/blog](https://www.capte.co/blog).
 2. Click the **`🔗 Capte Section Shortlinks`** bookmarklet in your bookmarks bar.
