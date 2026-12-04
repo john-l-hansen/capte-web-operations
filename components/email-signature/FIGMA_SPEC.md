@@ -154,7 +154,7 @@ Run this snippet in the Figma Dev Console (`Cmd+Option+I`) to automatically cons
       titleText.fontName = { family: "Arial", style: "Regular" };
       titleText.fontSize = 13;
       titleText.lineHeight = { value: 18, unit: "PIXELS" };
-      titleText.characters = "Lead Web/Print Designer & Web Operations";
+      titleText.characters = "Digital Design & Web Operations";
       titleText.fills = [{ type: 'SOLID', color: { r: 15/255, g: 15/255, b: 17/255 } }];
       contentBlock.appendChild(titleText);
 

@@ -17,7 +17,7 @@ export default declareComponent(EmailSignature, {
     }),
     jobTitle: props.Text({
       name: 'Job Title',
-      defaultValue: 'Lead Web/Print Designer & Web Operations',
+      defaultValue: 'Digital Design & Web Operations',
     }),
     email: props.Text({
       name: 'Email Address',
