@@ -1,7 +1,7 @@
 # Capte Technologies — Internal Email Signature Generator & Standardization Proposal
 
 **Document Reference**: `CAPTE-OPS-2026-SIG-001`  
-**Author**: John Hansen, Lead Web/Print Designer & Web Operations ([john@capte.co](mailto:john@capte.co))  
+**Author**: John Hansen, Web/Print Designer & Web Operations ([john@capte.co](mailto:john@capte.co))  
 **Target Deployment**: Capte Web Operations Portal & `capte.co` Internal Tooling  
 **Scope**: All Employees across Los Angeles, Versailles, and Amsterdam  
 **Status**: Proposal for Review & Deployment Authorization  

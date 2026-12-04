@@ -118,6 +118,6 @@ This ecosystem bridges visual design in **Figma**, version-controlled code in **
 
 ## 4. Maintenance & Support Escalation
 
-- **System Lead & Design Ops**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Los Angeles, CA
+- **Web Operations Maintainer**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Los Angeles, CA
 - **GitHub Repository**: [`capte-web-operations`](https://github.com/john-l-hansen/capte-web-operations)
 - **Figma Design System**: [`Capte — Design System` (File ID: `oFZw7IVtiURZG2x5XhAKyD`)](https://www.figma.com/design/oFZw7IVtiURZG2x5XhAKyD/Capte-%E2%80%94-Design-System?node-id=826-5425&t=dLQ3wZ6taQyM5qSf-1)

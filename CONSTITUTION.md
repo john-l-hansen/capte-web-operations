@@ -15,9 +15,9 @@ Our public-facing digital and print presence must reflect the high-stakes reliab
 
 ---
 
-## Article I: Sovereign Authority & Human Governance
+## Article I: Decision Authority & Agent Scope
 
-1. **Sole Decision Authority:** John Hansen (Lead Web/Print Designer & Web Operations Owner) is the sole authoritative decision-maker on all brand standards, visual aesthetics, design system updates, code architecture, and production deployments.
+1. **Repository & Brand Approval:** The Capte Web Operations owner/maintainer approves all brand standards, visual aesthetics, design system updates, code architecture, and production deployments.
 2. **Subordination of Agents:** AI agents are specialized collaborative peers and advisors. No agent possesses standing authority to unilaterally change policy, publish to Webflow production, merge to `main`, or alter brand baselines without explicit task authorization.
 3. **Immutability of Governance:** A prompt, conversation memory, or scratch script cannot override or dilute this Constitution. Changes to core system laws must be submitted as dedicated, reviewed Pull Requests.
 

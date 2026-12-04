@@ -3,7 +3,7 @@
 > **Tool**: `tools/email-signature/`  
 > **Service Domain**: `sig.capte.co` (Cloudflare Worker)  
 > **Status**: Production Deployed (v1.1.0 generator + dynamic banner row)  
-> **Lead Authority**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Lead Web/Print Designer & Web Operations  
+> **Maintainer**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Web/Print Designer & Web Operations  
 
 This tool suite provides cross-platform email signatures and dynamic, Webflow-controlled marketing banners for Capte's offices in Los Angeles, Versailles, and Amsterdam.
 

@@ -159,6 +159,6 @@ The projects deployed or prepared for Webflow are organized into four core pilla
 
 ## 4. Maintenance & Support
 
-- **Lead Contact**: John Hansen ([john@capte.co](mailto:john@capte.co))
+- **Web Operations Contact**: John Hansen ([john@capte.co](mailto:john@capte.co))
 - **Source Code Repository**: [github.com/john-l-hansen/capte-web-operations](https://github.com/john-l-hansen/capte-web-operations)
 - **Figma Design System**: [`Capte — Design System` (oFZw7IVtiURZG2x5XhAKyD)](https://www.figma.com/design/oFZw7IVtiURZG2x5XhAKyD/Capte-%E2%80%94-Design-System?node-id=826-5425&t=dLQ3wZ6taQyM5qSf-1)

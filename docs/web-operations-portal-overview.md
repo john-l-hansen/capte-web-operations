@@ -177,6 +177,6 @@ The repository is configured for autonomous and collaborative multi-agent develo
 
 ## 6. Support, Ownership & Escalation
 
-* **Owner & System Lead**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Los Angeles, CA
+* **Owner & Maintainer**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Los Angeles, CA
 * **Repository Issues & Bug Reports**: Direct via GitHub Issues at [`capte-web-operations/issues`](https://github.com/john-l-hansen/capte-web-operations/issues) or via email to [john@capte.co](mailto:john@capte.co).
 * **Security & Token Flags**: Report any design token drift, broken embed instances, or security considerations immediately to [john@capte.co](mailto:john@capte.co).

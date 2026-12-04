@@ -130,6 +130,6 @@ The repository provides standardized adapters (`AGENTS.md`, `CLAUDE.md`, `.agent
 
 ### 6. Support, Ownership & Escalation
 
-* **Owner & System Lead**: John Hansen (john@capte.co) — Los Angeles, CA
+* **Owner & Maintainer**: John Hansen (john@capte.co) — Los Angeles, CA
 * **Repository & Bug Tracker**: https://github.com/john-l-hansen/capte-web-operations
 * **Security Disclosures & Token Flags**: Report any design token drift, broken embed instances, or security considerations immediately to john@capte.co.

@@ -1,7 +1,7 @@
 # Capte Technologies — Centralized Email Signature Architecture & Implementation Plan
 
 **Document Reference**: `CAPTE-OPS-2026-SIG-002`  
-**Author**: John Hansen, Lead Web/Print Designer & Web Operations ([john@capte.co](mailto:john@capte.co))  
+**Author**: John Hansen, Web/Print Designer & Web Operations ([john@capte.co](mailto:john@capte.co))  
 **Target Domain**: `sig.capte.co` (Cloudflare Workers) + `capte.co` (Webflow CMS)  
 **Related Documents**: [`docs/proposals/email-signature-system-proposal.md`](email-signature-system-proposal.md), [`tools/email-signature/`](../../tools/email-signature/)  
 **Status**: Phase 1 Implemented & Deployed on `sig.capte.co` (2026-11-04); Phase 2 (M365 Add-in) Future Roadmap  

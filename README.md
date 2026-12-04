@@ -106,6 +106,6 @@ components/
 
 For bug reports, design token discrepancies, security flags, or technical inquiries regarding Capte's web components and design system integrations:
 
-- **Lead Contact & Authority**: **John Hansen** ([john@capte.co](mailto:john@capte.co))
+- **Web Operations Contact**: **John Hansen** ([john@capte.co](mailto:john@capte.co))
 - **Issue Tracking**: Submit a [GitHub Issue](https://github.com/john-l-hansen/capte-web-operations/issues) or Pull Request for code/token revisions.
 

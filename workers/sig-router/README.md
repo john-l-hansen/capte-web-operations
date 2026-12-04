@@ -3,7 +3,7 @@
 > **Domain**: `sig.capte.co`  
 > **Infrastructure**: Cloudflare Workers (`sig-capte`) + Webflow CMS (`Signature Campaigns`)  
 > **Status**: Deployed & Live  
-> **Lead Authority**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Lead Web/Print Designer & Web Operations  
+> **Maintainer**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Web/Print Designer & Web Operations  
 
 `sig.capte.co` is a lightweight, edge-cached Cloudflare Worker serving dynamic marketing banners and click-through attribution for Capte email signatures. Every company email signature links to two static URLs on `sig.capte.co`. Marketing schedules and updates banners by publishing directly in Webflow CMS—no employee needs to reinstall or update their email signature.
 
