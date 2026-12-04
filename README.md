@@ -17,7 +17,7 @@ Capte's public marketing website is hosted on Webflow. While Webflow provides vi
 We operate across specialized AI agents (Claude, ChatGPT / Codex, Antigravity).
 - **Single Source of Truth**: Because agents do not share a live chat socket, the local repository and git commits act as the shared brain.
 - **Domain Authority Matrix**:
-  - 📄 **Google Drive**: Strategic requirements, sales copy, approved business decisions.
+  - 📄 **SharePoint**: Strategic requirements, sales copy, approved business decisions.
   - 🎨 **Figma**: Visual design intent, interactive UI states, layout tokens (synced daily via GitHub Actions).
   - 💻 **GitHub**: Implementation code, pull request reviews, technical documentation.
   - 🌐 **Webflow**: Live production runtime, published embed delivery, and ultimate convergence destination.

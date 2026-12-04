@@ -5,7 +5,7 @@
 **Production Runtime**: [capte.co](https://capte.co) (Webflow Enterprise)  
 **Repository**: [`capte-web-operations`](https://github.com/john-l-hansen/capte-web-operations)  
 **Design System**: Figma (`Capte — Design System`, File ID: `oFZw7IVtiURZG2x5XhAKyD`)  
-**Status**: Active / Canonical Directory (Google Drive Ready)  
+**Status**: Active / Canonical Directory (SharePoint Ready)  
 
 ---
 

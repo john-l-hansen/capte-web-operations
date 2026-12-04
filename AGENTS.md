@@ -11,7 +11,7 @@ For detailed operational procedures, handoff templates, conflict resolution, and
 - **Owner & Maintainer**: John Hansen ([john@capte.co](mailto:john@capte.co)) — Web/Print Designer & Digital Design / Web Operations at Capte Technologies Inc. (Los Angeles, CA), managing [capte.co](https://www.capte.co) design direction, brand standards, and technical implementation.
 - **Reporting Issues**: Direct urgent flags, security disclosures, or design escalations to [john@capte.co](mailto:john@capte.co).
 - **Company**: Capte Technologies engineers industrial IoT, smart telemetry, and precision positioning systems for transit agencies, vehicle fleets, and industrial infrastructure across the U.S. and Europe.
-- **Tone & Aesthetic ("Technically Elegant")**: Every design and component must be clear, precise, restrained, accessible, and robust. We prioritize industrial clarity and clean ergonomics over decorative noise.
+- **Tone & Aesthetic**: Every design and component must be clear, precise, restrained, accessible, and robust. We prioritize industrial clarity and clean ergonomics over decorative noise.
 - **Operational Reality**: Webflow Designer is our production deployment target and the ultimate migration destination for all components and experiences when able; GitHub is our canonical version-controlled source of truth.
 
 ---
@@ -22,7 +22,7 @@ Authority is strictly scoped to domain functions. Timestamp recency does not aut
 
 | Domain | Authoritative Scope | What to Carry into a Task |
 | :--- | :--- | :--- |
-| **Google Drive** | Business requirements, sales specs, strategic decisions, approved copy. | Doc URL, section, approval date, decision owner. |
+| **SharePoint** | Business requirements, sales specs, strategic decisions, approved copy. | Doc/page URL, section, approval date, decision owner. |
 | **Figma** | Visual design intent, UI layouts, interactive states, design tokens. | [Capte Design System](https://www.figma.com/design/oFZw7IVtiURZG2x5XhAKyD/Capte-%E2%80%94-Design-System?node-id=826-5425&t=dLQ3wZ6taQyM5qSf-1) file/node URL, version/date, breakpoint specs. |
 | **GitHub** | Implementation code, version history, PR reviews, technical documentation. | Repo path, commit SHA, branch name, PR link. |
 | **Webflow** | Live deployed runtime state, page structures, published embeds. | Site/page URL, domain, embed location, deployed timestamp. |

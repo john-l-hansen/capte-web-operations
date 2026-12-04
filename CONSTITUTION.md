@@ -27,16 +27,16 @@ Our public-facing digital and print presence must reflect the high-stakes reliab
 
 Authority is strictly partitioned by functional domain. Recency of timestamp or proximity in chat memory does not supersede approved domain records.
 
-1. **Google Drive (Strategy & Copy):** Authoritative for business requirements, sales specifications, marketing approvals, executive decisions, and final copy.
+1. **SharePoint (Strategy & Copy):** Authoritative for business requirements, sales specifications, marketing approvals, executive decisions, and final copy.
 2. **Figma (Visual Design & Tokens):** Authoritative for approved visual design intent, component layouts, interactive states, design tokens, and spacing metrics.
 3. **GitHub (Implementation & Versioning):** Authoritative for source code, version history, code reviews, technical documentation, and deployment archives.
 4. **Webflow (Live Production Runtime & Migration Destination):** Authoritative for the active runtime DOM, published site state, and embed delivery. Webflow is our production deployment target and the ultimate destination for all components and experiences when able; GitHub is our canonical source of truth and code archive.
 
 ---
 
-## Article III: The "Technically Elegant" Standard & Accessibility
+## Article III: Standard & Accessibility
 
-Every visual asset, layout, component, and line of code must adhere to the standard of **Technical Elegance**:
+Every visual asset, layout, component, and line of code must adhere to the following **Standard & Accessibility** baseline:
 
 1. **Restraint & Hierarchy:** Prioritize clarity, legibility, and whitespace over gratuitous ornament or novelty animations.
 2. **Universal Accessibility (WCAG AA):**

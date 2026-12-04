@@ -56,7 +56,7 @@ Authority within Capte’s web operations is strictly scoped by functional domai
 
 | Domain | Authoritative Scope | What is Carried into Operations | Primary Owner / Platform |
 | :--- | :--- | :--- | :--- |
-| **Google Drive / Shared Docs** | Business requirements, sales specs, strategic campaign goals, approved legal/editorial copy. | Doc URL, approval date, business decision owner. | John Hansen / Executive Team |
+| **SharePoint / Shared Docs** | Business requirements, sales specs, strategic campaign goals, approved legal/editorial copy. | Doc URL, approval date, business decision owner. | John Hansen / Executive Team |
 | **Figma** | Visual design intent, UI layouts, interactive component states, design tokens. | `Capte — Design System` file/node URLs, breakpoint specs. | John Hansen / Figma Workspace |
 | **GitHub** | Implementation code, version history, CI/CD automation, technical documentation, design token builds. | Repo path, commit SHA, PR link, tagged releases. | `capte-web-operations` Repository |
 | **Webflow** | Live deployed runtime state, CMS collections, page structures, published embeds, and ultimate migration destination. | Site/page URL, embed component instances, 301 redirects. | Webflow Designer (`capte.co`) |

@@ -18,7 +18,7 @@ We maintain strict authority boundaries so agents know which system owns what:
 
 | System | Authoritative For | Non-Authoritative / Context Only |
 | :--- | :--- | :--- |
-| **Google Drive** | Strategic direction, executive approvals, sales copy, business requirements | Implementation details, draft notes |
+| **SharePoint** | Strategic direction, executive approvals, sales copy, business requirements | Implementation details, draft notes |
 | **Figma** | Visual design intent, layouts, breakpoints, spacing, interactive UI states | Live production state, untested prototypes |
 | **GitHub** | Code implementation, version history, PR reviews, technical documentation | Live deployment status |
 | **Webflow** | Actual live production runtime, published page DOM, active embeds | Code archiving, version history |
