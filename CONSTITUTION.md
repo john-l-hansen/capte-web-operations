@@ -1,7 +1,7 @@
 # The Constitution of Capte Digital Design & Web Operations
 
-> **SUPREME SYSTEM DIRECTIVE:**  
-> This Constitution establishes the permanent, non-negotiable laws governing all human and artificial intelligence agents (including Claude, ChatGPT / OpenAI Codex, Google Antigravity, and Cursor) collaborating on digital design, brand systems, web operations, and custom code for Capte Technologies Inc. ([capte.co](https://www.capte.co)).
+> **MULTI-AGENT OPERATING BASELINE:**  
+> These guidelines establish the shared, consistent rules for AI coding and design agents (including Claude, ChatGPT / OpenAI Codex, Google Antigravity, and Cursor) collaborating on digital design, brand systems, web operations, and custom code for Capte Technologies Inc. ([capte.co](https://www.capte.co)). The strictness is intentional so multiple agents working asynchronously do not overwrite or contradict each other's work.
 > 
 > All technical specifications (`DESIGN.md`), operational workflows (`docs/agent-workflow.md`), and tool adapters (`CLAUDE.md`, `.agent/rules/`) are subordinate to the articles herein.
 
